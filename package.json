@@ -1,0 +1,50 @@
+{
+  "name": "docker-ts-iac",
+  "version": "0.1.0",
+  "description": "Imperative Docker infrastructure-as-code in TypeScript: define networks, volumes, services and stacks as typed objects and run them through the Docker Compose CLI.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "bun": ">=1.0.0"
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "example": "bun examples/example.ts",
+    "prepublishOnly": "npm run typecheck && npm run build"
+  },
+  "keywords": [
+    "docker",
+    "docker-compose",
+    "compose",
+    "iac",
+    "infrastructure-as-code",
+    "typescript",
+    "containers",
+    "deployment"
+  ],
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.0",
+    "@types/js-yaml": "^4.0.9",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.0"
+  }
+}
