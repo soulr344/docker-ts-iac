@@ -4,6 +4,14 @@
   "description": "Imperative Docker infrastructure-as-code in TypeScript: define networks, volumes, services and stacks as typed objects and run them through the Docker Compose CLI.",
   "license": "MIT",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/soulr344/docker-ts-iac.git"
+  },
+  "homepage": "https://github.com/soulr344/docker-ts-iac#readme",
+  "bugs": {
+    "url": "https://github.com/soulr344/docker-ts-iac/issues"
+  },
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
